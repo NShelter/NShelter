@@ -22,18 +22,18 @@ Here are some ideas to get you started:
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&height=56&lines=Hi%2C%20I%27m%20YOUR_GITHUB_ID%20%F0%9F%91%8B;Security%20Engineer%20%C2%B7%20FinTech;%E7%99%BD%E5%A4%A9%E5%AE%88%E5%A4%A7%E9%97%A8%EF%BC%8C%E6%99%9A%E4%B8%8A%E5%AE%88%E5%91%8A%E8%AD%A6;%E9%98%B2%E7%81%AB%E5%A2%99%E6%8B%A6%E5%BE%97%E4%BD%8F%E6%B5%81%E9%87%8F%EF%BC%8C%E6%8B%A6%E4%B8%8D%E4%BD%8F%E9%9C%80%E6%B1%82%E5%8F%98%E6%9B%B4;%E5%85%88%E6%81%A2%E5%A4%8D%EF%BC%8C%E5%86%8D%E5%A4%8D%E7%9B%98%EF%BC%8C%E6%9C%80%E5%90%8E%E5%96%9D%E5%92%96%E5%95%A1" alt="Typing SVG" />
 </div>
 
-## 🧑‍💻 你好，我是 YOUR_GITHUB_ID
+## 🧑‍💻 你好，我是NShelter——小猪佩奇
 
-一名在金融行业和「告警、漏洞、值班电话」斗智斗勇的网络安全工程师。  
+一名在金融行业和安全事件斗智斗勇的网络安全工程师。  
 我的工作目标很简单：**把「不可能出问题」的系统，变成「暂时还没出问题」的系统。**  
 （放心，我只在自己的实验环境里「故意搞破坏」，你的系统很安全。）
 
 - 🛡️ **白天**：看告警、查日志、写策略，在评审会上温柔地说「这个端口不能开」
 - 🌙 **晚上**：写点小工具，给自家路由器再加一条 ACL（然后忘了自己加过）
-- 🧠 **特长**：200 条告警里 3 秒挑出真那条；以及把「中危」解释成「需要排期」
+- 🧠 **特长**：200 条告警里 3 秒挑出最不喜欢的那条；以及把「中危」解释成「需要排期」
 - 🫠 **弱点**：看到 `git push --force` 会心跳加速，看到「临时方案」上线会失眠
 - ☕ **生产依赖**：咖啡因 + 监控面板 + 一个绝不在周五发版的同事
-- 📌 **信条**：没有备份的勇敢，叫莽
+- 📌 **信条**：没有备份的勇敢，叫自由……Freedom！
 
 ## 📋 个人说明书（自评版）
 
@@ -78,7 +78,7 @@ Here are some ideas to get you started:
 ```mermaid
 flowchart TD
     A["🚨 告警响了"] --> B{"是真的吗？"}
-    B -->|误报，又一次| C["☕ 关掉，继续喝咖啡"]
+    B -->|误报，又一次| C["☕ 关掉，继续喝可乐"]
     B -->|看着像真的| D["打开三个看板 + 一个终端"]
     D --> E{"确认是真的？"}
     E -->|虚惊一场| C
@@ -101,9 +101,9 @@ focus:
 
 ## 📮 想聊两句？
 
-- 💬 交流 / 提问：直接在本仓库提 [Issue](https://github.com/YOUR_GITHUB_ID/YOUR_GITHUB_ID/issues)
-- 📧 邮箱：`your.email@example.com`
-- 🌐 博客：<https://your-blog.example.com>
+- 💬 交流 / 提问：直接在本仓库提 [Issue](Blablabla……)
+- 📧 邮箱：`youguesswhat@gg.com`
+- 🌐 博客：<https://none-blog.example.com>
 
 <details>
 <summary>🎁 点都点了，顺手看看我的三条安全信条</summary>
@@ -121,5 +121,5 @@ focus:
   <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_ID&style=flat-square&color=0e75b6&label=Visitors" alt="Profile Views" />
   <br/><br/>
   <sub>「安全不是产品，而是一种生活习惯。」</sub><br/>
-  <sub><i>—— 以及我的 on-call 手机</i></sub>
+  <sub><i>—— 以及我的小猪佩奇</i></sub>
 </div>
